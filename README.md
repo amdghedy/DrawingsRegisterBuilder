@@ -4,6 +4,10 @@ Scans bulk **CAD (.dwg / .dxf)** or **PDF** drawings, reads the drawing number /
 from the title block, and writes an **Excel drawings register (.xlsx)**. Free / open-source only, runs
 locally in your browser - nothing is uploaded anywhere.
 
+## Screenshot
+
+![Drawings Register Builder](screenshots/drawings-register-builder.png)
+
 ## Start (Windows)
 1. Install Python 3.9+ (python.org, tick "Add to PATH").
 2. Double-click **run.bat** (first run creates a virtual environment and installs 4 packages), the browser opens
