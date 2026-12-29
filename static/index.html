@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drawings Register Builder</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">&#9638;</span> Drawings Register Builder</div>
+  <div class="seg" id="modeSwitch" title="Scenario mode - PDF and CAD are never mixed">
+    <button data-mode="pdf">PDF mode</button>
+    <button data-mode="cad">CAD mode &middot; DWG / DXF</button>
+  </div>
+  <nav class="steps" id="steps">
+    <button data-step="1">1 &middot; Files</button>
+    <button data-step="2">2 &middot; Sample &amp; mapping</button>
+    <button data-step="3">3 &middot; Run &amp; export</button>
+  </nav>
+  <button class="env" id="envBadge" title="DWG converter settings" style="background:none;border:0;cursor:pointer;font:inherit"></button>
+</header>
+
+<main>
+  <!-- ============ STEP 1 : FILES ============ -->
+  <section id="step1" class="step">
+    <div class="card">
+      <h2>Drawings to scan <span class="pill" id="modePill"></span></h2>
+      <p class="muted" id="modeHelp"></p>
+      <div class="drop" id="drop">
+        <div><b>Drop files here</b> or</div>
+        <div class="row center">
+          <label class="btn primary"><input type="file" id="fileInput" multiple hidden>Add files&hellip;</label>
+          <label class="btn"><input type="file" id="dirInput" webkitdirectory multiple hidden>Add a folder&hellip;</label>
+        </div>
+        <div class="muted small">Uploads are copied to the local work folder. Subfolders are scanned.</div>
+      </div>
+      <div class="row gap folderrow">
+        <input type="text" id="folderPath" placeholder="…or type a folder path on this computer, e.g. D:\Project\Drawings" class="grow">
+        <label class="chk"><input type="checkbox" id="folderRec" checked> include subfolders</label>
+        <button class="btn" id="folderBtn">Scan folder</button>
+        <button class="btn ghost" id="demoBtn" title="Use the bundled sample drawings">Use bundled samples</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="row between">
+        <h3 id="fileCount">No files yet</h3>
+        <div class="row gap">
+          <button class="btn small" id="selAll">Select all</button>
+          <button class="btn small" id="selNone">None</button>
+          <button class="btn small danger" id="clearFiles">Clear list</button>
+          <button class="btn primary" id="toStep2">Next: sample &amp; mapping &rarr;</button>
+        </div>
+      </div>
+      <div class="tablewrap short"><table class="tbl" id="fileTbl"><thead><tr><th></th><th>File</th><th>Folder</th><th class="num">Size</th><th></th></tr></thead><tbody></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- ============ STEP 2 : SAMPLE & MAPPING ============ -->
+  <section id="step2" class="step">
+    <div class="work">
+      <div class="viewerCol">
+        <div class="vbar">
+          <div class="row gap wrap">
+            <label class="btn primary small"><input type="file" id="sampleInput" hidden>Attach sample drawing&hellip;</label>
+            <span class="muted small" id="sampleName">No sample attached</span>
+            <select id="sheetSel" title="Sheet / layout / page"></select>
+          </div>
+          <div class="row gap wrap">
+            <div class="seg small" id="toolSeg">
+              <button data-tool="pan" class="on" title="Pan / select text (hold Space to pan anywhere)">&#9995; Pan / pick</button>
+              <button data-tool="draw" title="Drag to draw a rectangle for the armed region">&#9645; Draw region</button>
+            </div>
+            <button class="btn small" id="zIn">+</button><button class="btn small" id="zOut">&minus;</button>
+            <button class="btn small" id="zFit">Fit</button><button class="btn small" id="zTB" title="Zoom to the bottom-right (title block)">Title block</button>
+            <label class="chk"><input type="checkbox" id="showGrid" checked> grid</label>
+            <input type="number" id="gridCols" min="1" max="60" value="12" class="n3" title="grid columns">&times;<input type="number" id="gridRows" min="1" max="60" value="8" class="n3" title="grid rows">
+            <label class="chk"><input type="checkbox" id="showTexts" checked> text boxes</label>
+            <button class="btn small" id="optBtn">Options&hellip;</button>
+          </div>
+        </div>
+        <div class="canvaswrap" id="cwrap">
+          <canvas id="cv"></canvas>
+          <div class="cv-empty" id="cvEmpty">Attach a sample drawing (PDF or DWG/DXF) to see it here.<br><span class="muted">Mouse wheel = zoom &middot; drag = pan &middot; click a text = pick it</span></div>
+          <div class="cv-msg" id="cvMsg"></div>
+        </div>
+        <div class="statusbar"><span id="stCursor">&nbsp;</span><span id="stZoom"></span><span id="stInfo"></span></div>
+        <div class="below">
+          <div class="card slim" id="pickCard"><div class="muted small">Click any text in the drawing to inspect it, then map it to a field.</div></div>
+          <div class="card slim"><b class="small">Layers</b> <span class="muted small" id="layerHint"></span><div id="layerList" class="layers"></div></div>
+        </div>
+      </div>
+
+      <div class="mapCol">
+        <div class="row between">
+          <h3>Field mapping</h3>
+          <div class="row gap">
+            <button class="btn small" id="profSave">Save profile</button>
+            <label class="btn small"><input type="file" id="profLoad" accept=".json" hidden>Load</label>
+            <button class="btn small danger" id="profReset">Reset</button>
+          </div>
+        </div>
+        <div class="row gap" style="margin:6px 0">
+          <select id="profExamples" class="grow" title="Load a bundled example mapping profile"><option value="">Load an example profile&hellip;</option></select>
+        </div>
+        <p class="muted small" id="mapHelp"></p>
+        <div id="fields"></div>
+        <button class="btn" id="addField">+ Add field</button>
+        <div class="row between" style="margin-top:14px">
+          <span class="muted small" id="autoInfo"></span>
+          <button class="btn primary" id="toStep3">Next: run &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STEP 3 : RUN ============ -->
+  <section id="step3" class="step">
+    <div class="card">
+      <div class="row between wrap">
+        <div>
+          <h2>Run scan &amp; export</h2>
+          <div class="muted" id="runSummary"></div>
+        </div>
+        <div class="row gap wrap">
+          <button class="btn primary big" id="runBtn">&#9654; Scan selected files</button>
+          <button class="btn danger" id="cancelBtn" hidden>Cancel</button>
+        </div>
+      </div>
+      <div class="progress" id="progWrap" hidden><div id="progBar"></div></div>
+      <div class="muted small" id="progText"></div>
+    </div>
+    <div class="card" id="resCard" hidden>
+      <div class="row between wrap">
+        <h3 id="resTitle">Results</h3>
+        <div class="row gap wrap">
+          <label class="chk"><input type="checkbox" id="onlyIssues"> show only issues</label>
+          <button class="btn" id="csvBtn">CSV</button>
+          <button class="btn primary" id="xlsxBtn">&#11015; Download Excel register (.xlsx)</button>
+        </div>
+      </div>
+      <p class="muted small">Cells are editable &mdash; corrections are included in the export.</p>
+      <div class="tablewrap tall"><table class="tbl res" id="resTbl"><thead></thead><tbody></tbody></table></div>
+    </div>
+  </section>
+</main>
+
+<!-- mode gate -->
+<div class="gate" id="modeGate">
+  <div class="gatebox">
+    <h1>Drawings Register Builder</h1>
+    <p>Choose a scenario. Each scenario has its own tools, mapping and results &mdash; PDF and CAD are never mixed in one run.</p>
+    <div class="cards2">
+      <button class="bigcard" data-mode="pdf">
+        <div class="ico">PDF</div><b>PDF drawings</b>
+        <span>Reads <u>PDF layers</u> (optional content) and X/Y regions of every page. Title, number, revision, scale and sheet size.</span>
+      </button>
+      <button class="bigcard" data-mode="cad">
+        <div class="ico">DWG</div><b>CAD drawings (.dwg / .dxf)</b>
+        <span>Reads <u>title-block attributes</u> (block name + tag), layer text and X/Y regions of every layout.</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- options dialog -->
+<dialog id="optDialog">
+  <form method="dialog" class="dlg">
+    <h3>Scan options</h3>
+    <div id="optBody"></div>
+    <div class="row end gap" style="margin-top:14px"><button class="btn primary" value="ok">Apply</button></div>
+  </form>
+</dialog>
+
+<dialog id="convDialog">
+  <form method="dialog" class="dlg" style="min-width:520px">
+    <h3>DWG converter</h3>
+    <p class="muted small">DWG is a closed format, so it is converted to DXF first by a free tool. A LibreDWG build is bundled for Windows (tools/libredwg). You can use another one:</p>
+    <div id="convStatus" class="small" style="margin:8px 0"></div>
+    <label class="f">Custom converter path (dwg2dxf.exe or ODAFileConverter.exe) &mdash; leave empty to use the bundled one
+      <input type="text" id="convPath" placeholder="C:\Tools\libredwg\dwg2dxf.exe"></label>
+    <div class="row gap" style="margin-top:8px"><button type="button" class="btn small" id="convSave">Save path</button>
+      <button type="button" class="btn small" id="convTest">Test converter</button></div>
+    <div id="convMsg" class="small" style="margin-top:8px;word-break:break-all"></div>
+    <p class="muted small" style="margin-top:10px">Other options: <b>ODA File Converter</b> (free download, best for the newest DWG versions) &middot;
+      <b>LibreDWG</b> on Linux/macOS: run <code>tools/build_libredwg.sh</code> &middot; or save drawings as DXF.</p>
+    <div class="row end gap" style="margin-top:12px"><button class="btn primary" value="ok">Close</button></div>
+  </form>
+</dialog>
+<div id="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

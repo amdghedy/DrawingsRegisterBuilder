@@ -1,0 +1,30 @@
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Build output and caches
+build/
+dist/
+workdir/
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*.pyc
+*.pyo
+*.pdb
+*.log
+*.tmp
+
+# PyInstaller
+*.spec.bak
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local runtime settings
+settings.json
+settings.json.bak

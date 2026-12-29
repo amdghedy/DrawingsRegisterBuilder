@@ -1,0 +1,702 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1015
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$INSUNITS
+ 70
+4
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+  5
+213
+ 70
+11
+  0
+LAYER
+  5
+214
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+215
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BORDER
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+216
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-LINE
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+217
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-TITLE
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+218
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-NUMBER
+ 70
+0
+ 62
+3
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+219
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-REV
+ 70
+0
+ 62
+1
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+21A
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-PRJ
+ 70
+0
+ 62
+4
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+21B
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-DISC
+ 70
+0
+ 62
+5
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+21C
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-SEQ
+ 70
+0
+ 62
+6
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+21D
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-TYPE
+ 70
+0
+ 62
+8
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+21E
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-ANNO
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+21F
+ 70
+0
+  0
+BLOCK_RECORD
+  5
+211
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+  0
+BLOCK_RECORD
+  5
+20F
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+220
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Model_Space
+  0
+ENDBLK
+  5
+221
+  8
+0
+  0
+BLOCK
+  5
+222
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Paper_Space
+  0
+ENDBLK
+  5
+223
+  8
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+201
+  8
+BORDER
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+420.0
+ 20
+0
+ 10
+420.0
+ 20
+297.0
+ 10
+0
+ 20
+297.0
+  0
+LWPOLYLINE
+  5
+202
+  8
+BORDER
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+10
+ 20
+10
+ 10
+410.0
+ 20
+10
+ 10
+410.0
+ 20
+287.0
+ 10
+10
+ 20
+287.0
+  0
+LWPOLYLINE
+  5
+203
+  8
+TB-LINE
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+230.0
+ 20
+10
+ 10
+410.0
+ 20
+10
+ 10
+410.0
+ 20
+70
+ 10
+230.0
+ 20
+70
+  0
+LINE
+  5
+204
+  8
+TB-LINE
+ 67
+1
+ 10
+230.0
+ 20
+30
+ 30
+0
+ 11
+410.0
+ 21
+30
+ 31
+0
+  0
+LINE
+  5
+205
+  8
+TB-LINE
+ 67
+1
+ 10
+350.0
+ 20
+10
+ 30
+0
+ 11
+350.0
+ 21
+70
+ 31
+0
+  0
+TEXT
+  5
+206
+  8
+TB-TITLE
+ 67
+1
+ 10
+234.0
+ 20
+40
+ 30
+0
+ 40
+5
+  1
+WATER SUPPLY LAYOUT
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+207
+  8
+TB-TITLE
+ 67
+1
+ 10
+234.0
+ 20
+34
+ 30
+0
+ 40
+3
+  1
+(ZONE B)
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+208
+  8
+TB-NUMBER
+ 67
+1
+ 10
+354.0
+ 20
+16
+ 30
+0
+ 40
+4.5
+  1
+NOT-USED-0000
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+209
+  8
+TB-REV
+ 67
+1
+ 10
+380.0
+ 20
+50
+ 30
+0
+ 40
+5
+  1
+C
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20A
+  8
+TB-PRJ
+ 67
+1
+ 10
+234.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+PRJ01
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20B
+  8
+TB-DISC
+ 67
+1
+ 10
+264.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+MEC
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20C
+  8
+TB-TYPE
+ 67
+1
+ 10
+294.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+DR
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20D
+  8
+TB-SEQ
+ 67
+1
+ 10
+324.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+0105
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20E
+  8
+A-ANNO
+ 67
+1
+ 10
+40
+ 20
+250
+ 30
+0
+ 40
+6
+  1
+SCALE 1:200
+ 50
+0
+  7
+STANDARD
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+224
+100
+AcDbDictionary
+  3
+Layout1
+350
+210
+  0
+LAYOUT
+  5
+225
+100
+AcDbPlotSettings
+  1
+
+ 44
+0
+ 45
+0
+ 72
+1
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+330
+211
+  0
+LAYOUT
+  5
+226
+100
+AcDbPlotSettings
+  1
+
+ 44
+420.0
+ 45
+297.0
+ 72
+1
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+330
+20F
+  0
+ENDSEC
+  0
+EOF

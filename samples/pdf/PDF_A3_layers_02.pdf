@@ -1,0 +1,148 @@
+%PDF-1.7
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /OCProperties << /OCGs [5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] /D << /Order [5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] /ON [5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] >> >> >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [17 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /OCG /Name (BORDER) >>
+endobj
+6 0 obj
+<< /Type /OCG /Name (TB-LINES) >>
+endobj
+7 0 obj
+<< /Type /OCG /Name (TB-LABELS) >>
+endobj
+8 0 obj
+<< /Type /OCG /Name (A-PROJECT) >>
+endobj
+9 0 obj
+<< /Type /OCG /Name (A-TITLE) >>
+endobj
+10 0 obj
+<< /Type /OCG /Name (A-DWGNO) >>
+endobj
+11 0 obj
+<< /Type /OCG /Name (A-REV) >>
+endobj
+12 0 obj
+<< /Type /OCG /Name (A-SCALE) >>
+endobj
+13 0 obj
+<< /Type /OCG /Name (A-DATE) >>
+endobj
+14 0 obj
+<< /Type /OCG /Name (A-ANNO) >>
+endobj
+15 0 obj
+<< /Type /OCG /Name (A-GEOM) >>
+endobj
+16 0 obj
+<< /Length 1452 >>
+stream
+/OC /Lyr0 BDC
+1.0 w 14.00 14.00 1162.55 813.89 re S
+EMC
+/OC /Lyr0 BDC
+2.0 w 28.00 28.00 1134.55 785.89 re S
+EMC
+/OC /Lyr1 BDC
+1.0 w 652.55 28.00 510.00 170.00 re S
+EMC
+/OC /Lyr1 BDC
+0.5 w 652.55 85.00 m 1162.55 85.00 l S
+EMC
+/OC /Lyr1 BDC
+0.5 w 992.55 28.00 m 992.55 198.00 l S
+EMC
+/OC /Lyr1 BDC
+0.5 w 1077.55 85.00 m 1077.55 156.00 l S
+EMC
+/OC /Lyr1 BDC
+0.5 w 652.55 156.00 m 1162.55 156.00 l S
+EMC
+/OC /Lyr2 BDC
+BT /F1 6 Tf 658.55 188.00 Td (PROJECT) Tj ET
+EMC
+/OC /Lyr2 BDC
+BT /F1 6 Tf 658.55 148.00 Td (TITLE) Tj ET
+EMC
+/OC /Lyr2 BDC
+BT /F1 6 Tf 998.55 77.00 Td (DRAWING NO.) Tj ET
+EMC
+/OC /Lyr2 BDC
+BT /F1 6 Tf 1083.55 148.00 Td (REV) Tj ET
+EMC
+/OC /Lyr2 BDC
+BT /F1 6 Tf 658.55 77.00 Td (SCALE) Tj ET
+EMC
+/OC /Lyr2 BDC
+BT /F1 6 Tf 772.55 77.00 Td (DATE) Tj ET
+EMC
+/OC /Lyr3 BDC
+BT /F2 12 Tf 660.55 170.00 Td (CAIRO TOWER) Tj ET
+EMC
+/OC /Lyr4 BDC
+BT /F2 15 Tf 660.55 118.00 Td (LEVEL 2 FLOOR PLAN) Tj ET
+EMC
+/OC /Lyr5 BDC
+BT /F2 14 Tf 1002.55 46.00 Td (CT-ARC-DWG-0102) Tj ET
+EMC
+/OC /Lyr6 BDC
+BT /F2 20 Tf 1088.55 113.00 Td (A) Tj ET
+EMC
+/OC /Lyr7 BDC
+BT /F1 12 Tf 660.55 46.00 Td (1:50) Tj ET
+EMC
+/OC /Lyr8 BDC
+BT /F1 10 Tf 774.55 46.00 Td (13/03/2026) Tj ET
+EMC
+/OC /Lyr9 BDC
+BT /F1 24 Tf 80.00 751.89 Td (GENERAL ARRANGEMENT) Tj ET
+EMC
+/OC /Lyr9 BDC
+BT /F1 12 Tf 80.00 711.89 Td (NOTE: DO NOT SCALE FROM THIS DRAWING) Tj ET
+EMC
+/OC /Lyr10 BDC
+1.5 w 80.00 641.89 m 1090.55 241.89 l S
+EMC
+/OC /Lyr10 BDC
+1.0 w 200.00 300.00 400.00 250.00 re S
+EMC
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1190.55 841.89] /Contents 16 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> /Properties << /Lyr0 5 0 R /Lyr1 6 0 R /Lyr2 7 0 R /Lyr3 8 0 R /Lyr4 9 0 R /Lyr5 10 0 R /Lyr6 11 0 R /Lyr7 12 0 R /Lyr8 13 0 R /Lyr9 14 0 R /Lyr10 15 0 R >> >> >>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000326 00000 n 
+0000000384 00000 n 
+0000000454 00000 n 
+0000000529 00000 n 
+0000000576 00000 n 
+0000000625 00000 n 
+0000000675 00000 n 
+0000000725 00000 n 
+0000000773 00000 n 
+0000000822 00000 n 
+0000000869 00000 n 
+0000000918 00000 n 
+0000000966 00000 n 
+0000001014 00000 n 
+0000001062 00000 n 
+0000002567 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+2869
+%%EOF

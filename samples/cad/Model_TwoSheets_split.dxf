@@ -1,0 +1,1176 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1015
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$INSUNITS
+ 70
+4
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+  5
+22F
+ 70
+7
+  0
+LAYER
+  5
+230
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+231
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BORDER
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+232
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-LINE
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+233
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-LABEL
+ 70
+0
+ 62
+8
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+234
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-ATTR
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+235
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-INSERT
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+236
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-ANNO
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+237
+ 70
+0
+  0
+BLOCK_RECORD
+  5
+22D
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+  0
+BLOCK_RECORD
+  5
+22E
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+  0
+BLOCK_RECORD
+  5
+216
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TITLEBLOCK_A3
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+238
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Model_Space
+  0
+ENDBLK
+  5
+239
+  8
+0
+  0
+BLOCK
+  5
+23A
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+TITLEBLOCK_A3
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TITLEBLOCK_A3
+  0
+LWPOLYLINE
+  5
+201
+  8
+TB-LINE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+180.0
+ 20
+0
+ 10
+180.0
+ 20
+60.0
+ 10
+0
+ 20
+60.0
+  0
+LINE
+  5
+202
+  8
+TB-LINE
+ 10
+0
+ 20
+20
+ 30
+0
+ 11
+180.0
+ 21
+20
+ 31
+0
+  0
+LINE
+  5
+203
+  8
+TB-LINE
+ 10
+120
+ 20
+0
+ 30
+0
+ 11
+120
+ 21
+60.0
+ 31
+0
+  0
+LINE
+  5
+204
+  8
+TB-LINE
+ 10
+150
+ 20
+20
+ 30
+0
+ 11
+150
+ 21
+45
+ 31
+0
+  0
+LINE
+  5
+205
+  8
+TB-LINE
+ 10
+0
+ 20
+45
+ 30
+0
+ 11
+180.0
+ 21
+45
+ 31
+0
+  0
+LINE
+  5
+206
+  8
+TB-LINE
+ 10
+40
+ 20
+0
+ 30
+0
+ 11
+40
+ 21
+20
+ 31
+0
+  0
+LINE
+  5
+207
+  8
+TB-LINE
+ 10
+80
+ 20
+0
+ 30
+0
+ 11
+80
+ 21
+20
+ 31
+0
+  0
+TEXT
+  5
+208
+  8
+TB-LABEL
+ 10
+2
+ 20
+52
+ 30
+0
+ 40
+2.0
+  1
+PROJECT
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+209
+  8
+TB-LABEL
+ 10
+2
+ 20
+41
+ 30
+0
+ 40
+2.0
+  1
+TITLE
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20A
+  8
+TB-LABEL
+ 10
+122
+ 20
+16
+ 30
+0
+ 40
+2.0
+  1
+DWG NO.
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20B
+  8
+TB-LABEL
+ 10
+152
+ 20
+41
+ 30
+0
+ 40
+2.0
+  1
+REV
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20C
+  8
+TB-LABEL
+ 10
+2
+ 20
+16
+ 30
+0
+ 40
+2.0
+  1
+SCALE
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20D
+  8
+TB-LABEL
+ 10
+42
+ 20
+16
+ 30
+0
+ 40
+2.0
+  1
+DATE
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20E
+  8
+TB-LABEL
+ 10
+82
+ 20
+16
+ 30
+0
+ 40
+2.0
+  1
+DRAWN
+ 50
+0
+  7
+STANDARD
+  0
+ATTDEF
+  5
+20F
+  8
+TB-ATTR
+ 10
+3
+ 20
+48
+ 30
+0
+ 40
+4
+  1
+PROJECT NAME
+  3
+PROJECT
+  2
+PROJECT
+ 70
+0
+  0
+ATTDEF
+  5
+210
+  8
+TB-ATTR
+ 10
+3
+ 20
+28
+ 30
+0
+ 40
+5
+  1
+DRAWING TITLE
+  3
+TITLE
+  2
+TITLE
+ 70
+0
+  0
+ATTDEF
+  5
+211
+  8
+TB-ATTR
+ 10
+123
+ 20
+6
+ 30
+0
+ 40
+4.5
+  1
+DWG-000
+  3
+DWG_NO
+  2
+DWG_NO
+ 70
+0
+  0
+ATTDEF
+  5
+212
+  8
+TB-ATTR
+ 10
+156
+ 20
+30
+ 30
+0
+ 40
+5
+  1
+A
+  3
+REV
+  2
+REV
+ 70
+0
+  0
+ATTDEF
+  5
+213
+  8
+TB-ATTR
+ 10
+3
+ 20
+6
+ 30
+0
+ 40
+4
+  1
+1:100
+  3
+SCALE
+  2
+SCALE
+ 70
+0
+  0
+ATTDEF
+  5
+214
+  8
+TB-ATTR
+ 10
+43
+ 20
+6
+ 30
+0
+ 40
+3.5
+  1
+01/01/2026
+  3
+DATE
+  2
+DATE
+ 70
+0
+  0
+ENDBLK
+  5
+23B
+  8
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+217
+  8
+BORDER
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+0
+ 10
+420.0
+ 20
+0
+ 10
+420.0
+ 20
+297.0
+ 10
+0.0
+ 20
+297.0
+  0
+LWPOLYLINE
+  5
+218
+  8
+BORDER
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+10.0
+ 20
+10
+ 10
+410.0
+ 20
+10
+ 10
+410.0
+ 20
+287.0
+ 10
+10.0
+ 20
+287.0
+  0
+INSERT
+  5
+219
+  8
+TB-INSERT
+ 66
+1
+  2
+TITLEBLOCK_A3
+ 10
+230.0
+ 20
+10
+ 30
+0
+ 41
+1
+ 42
+1
+ 43
+1
+ 50
+0
+  0
+ATTRIB
+  5
+21A
+  8
+TB-ATTR
+ 10
+233.0
+ 20
+58
+ 30
+0
+ 40
+4
+  1
+CAIRO TOWER
+  2
+PROJECT
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+21B
+  8
+TB-ATTR
+ 10
+233.0
+ 20
+38
+ 30
+0
+ 40
+5
+  1
+LIGHTING LAYOUT - GROUND FLOOR
+  2
+TITLE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+21C
+  8
+TB-ATTR
+ 10
+353.0
+ 20
+16
+ 30
+0
+ 40
+4.5
+  1
+CT-ELE-DWG-0301
+  2
+DWG_NO
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+21D
+  8
+TB-ATTR
+ 10
+386.0
+ 20
+40
+ 30
+0
+ 40
+5
+  1
+0
+  2
+REV
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+21E
+  8
+TB-ATTR
+ 10
+233.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+1:100
+  2
+SCALE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+21F
+  8
+TB-ATTR
+ 10
+273.0
+ 20
+16
+ 30
+0
+ 40
+3.5
+  1
+15/05/2026
+  2
+DATE
+ 70
+0
+ 50
+0
+  0
+SEQEND
+  5
+220
+  8
+TB-INSERT
+  0
+TEXT
+  5
+221
+  8
+A-ANNO
+ 10
+40.0
+ 20
+200
+ 30
+0
+ 40
+8
+  1
+DRAWING AREA 1
+ 50
+0
+  7
+STANDARD
+  0
+LWPOLYLINE
+  5
+222
+  8
+BORDER
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+520.0
+ 20
+0
+ 10
+940.0
+ 20
+0
+ 10
+940.0
+ 20
+297.0
+ 10
+520.0
+ 20
+297.0
+  0
+LWPOLYLINE
+  5
+223
+  8
+BORDER
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+530.0
+ 20
+10
+ 10
+930.0
+ 20
+10
+ 10
+930.0
+ 20
+287.0
+ 10
+530.0
+ 20
+287.0
+  0
+INSERT
+  5
+224
+  8
+TB-INSERT
+ 66
+1
+  2
+TITLEBLOCK_A3
+ 10
+750.0
+ 20
+10
+ 30
+0
+ 41
+1
+ 42
+1
+ 43
+1
+ 50
+0
+  0
+ATTRIB
+  5
+225
+  8
+TB-ATTR
+ 10
+753.0
+ 20
+58
+ 30
+0
+ 40
+4
+  1
+CAIRO TOWER
+  2
+PROJECT
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+226
+  8
+TB-ATTR
+ 10
+753.0
+ 20
+38
+ 30
+0
+ 40
+5
+  1
+LIGHTING LAYOUT - FIRST FLOOR
+  2
+TITLE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+227
+  8
+TB-ATTR
+ 10
+873.0
+ 20
+16
+ 30
+0
+ 40
+4.5
+  1
+CT-ELE-DWG-0302
+  2
+DWG_NO
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+228
+  8
+TB-ATTR
+ 10
+906.0
+ 20
+40
+ 30
+0
+ 40
+5
+  1
+1
+  2
+REV
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+229
+  8
+TB-ATTR
+ 10
+753.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+1:100
+  2
+SCALE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+22A
+  8
+TB-ATTR
+ 10
+793.0
+ 20
+16
+ 30
+0
+ 40
+3.5
+  1
+15/05/2026
+  2
+DATE
+ 70
+0
+ 50
+0
+  0
+SEQEND
+  5
+22B
+  8
+TB-INSERT
+  0
+TEXT
+  5
+22C
+  8
+A-ANNO
+ 10
+560.0
+ 20
+200
+ 30
+0
+ 40
+8
+  1
+DRAWING AREA 2
+ 50
+0
+  7
+STANDARD
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+23C
+100
+AcDbDictionary
+  0
+LAYOUT
+  5
+23D
+100
+AcDbPlotSettings
+  1
+
+ 44
+0
+ 45
+0
+ 72
+1
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+330
+22D
+  0
+ENDSEC
+  0
+EOF

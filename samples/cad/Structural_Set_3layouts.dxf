@@ -1,0 +1,2218 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1015
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$INSUNITS
+ 70
+4
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LAYER
+  5
+256
+ 70
+12
+  0
+LAYER
+  5
+257
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+258
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+BORDER
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+259
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-WALL
+ 70
+0
+ 62
+1
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+25A
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-GRID
+ 70
+0
+ 62
+3
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+25B
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-COL
+ 70
+0
+ 62
+5
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+25C
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-DOOR
+ 70
+0
+ 62
+6
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+25D
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+A-ANNO
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+25E
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-LINE
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+25F
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-LABEL
+ 70
+0
+ 62
+8
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+260
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-ATTR
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+261
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TB-INSERT
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+262
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+VPORTS
+ 70
+0
+ 62
+8
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+263
+ 70
+0
+  0
+BLOCK_RECORD
+  5
+254
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+  0
+BLOCK_RECORD
+  5
+236
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+  0
+BLOCK_RECORD
+  5
+243
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space0
+  0
+BLOCK_RECORD
+  5
+250
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space1
+  0
+BLOCK_RECORD
+  5
+252
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space2
+  0
+BLOCK_RECORD
+  5
+216
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TB_A3
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+264
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Model_Space
+  0
+ENDBLK
+  5
+265
+  8
+0
+  0
+BLOCK
+  5
+266
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Paper_Space
+  0
+ENDBLK
+  5
+267
+  8
+0
+  0
+BLOCK
+  5
+268
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+*Paper_Space0
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Paper_Space0
+  0
+LWPOLYLINE
+  5
+238
+  8
+BORDER
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+420.0
+ 20
+0
+ 10
+420.0
+ 20
+297.0
+ 10
+0
+ 20
+297.0
+  0
+LWPOLYLINE
+  5
+239
+  8
+BORDER
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+10
+ 20
+10
+ 10
+410.0
+ 20
+10
+ 10
+410.0
+ 20
+287.0
+ 10
+10
+ 20
+287.0
+  0
+VIEWPORT
+  5
+23A
+  8
+VPORTS
+ 67
+1
+100
+AcDbViewport
+ 10
+150
+ 20
+170
+ 30
+0
+ 40
+270
+ 41
+190
+ 68
+1
+ 69
+2
+ 12
+10000
+ 22
+7500
+ 45
+19000.0
+ 51
+0
+  0
+INSERT
+  5
+23B
+  8
+TB-INSERT
+ 67
+1
+ 66
+1
+  2
+TB_A3
+ 10
+230.0
+ 20
+10
+ 30
+0
+ 41
+1
+ 42
+1
+ 43
+1
+ 50
+0
+  0
+ATTRIB
+  5
+23C
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+58
+ 30
+0
+ 40
+4
+  1
+CAIRO TOWER
+  2
+PROJECT
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+23D
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+38
+ 30
+0
+ 40
+5
+  1
+GROUND FLOOR SLAB PLAN
+  2
+TITLE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+23E
+  8
+TB-ATTR
+ 67
+1
+ 10
+353.0
+ 20
+16
+ 30
+0
+ 40
+4.5
+  1
+CT-STR-DWG-0202
+  2
+DWG_NO
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+23F
+  8
+TB-ATTR
+ 67
+1
+ 10
+386.0
+ 20
+40
+ 30
+0
+ 40
+5
+  1
+A
+  2
+REV
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+240
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+1:100
+  2
+SCALE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+241
+  8
+TB-ATTR
+ 67
+1
+ 10
+273.0
+ 20
+16
+ 30
+0
+ 40
+3.5
+  1
+02/04/2026
+  2
+DATE
+ 70
+0
+ 50
+0
+  0
+SEQEND
+  5
+242
+  8
+TB-INSERT
+  0
+ENDBLK
+  5
+269
+  8
+0
+  0
+BLOCK
+  5
+26A
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+*Paper_Space1
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Paper_Space1
+  0
+LWPOLYLINE
+  5
+245
+  8
+BORDER
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+420.0
+ 20
+0
+ 10
+420.0
+ 20
+297.0
+ 10
+0
+ 20
+297.0
+  0
+LWPOLYLINE
+  5
+246
+  8
+BORDER
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+10
+ 20
+10
+ 10
+410.0
+ 20
+10
+ 10
+410.0
+ 20
+287.0
+ 10
+10
+ 20
+287.0
+  0
+VIEWPORT
+  5
+247
+  8
+VPORTS
+ 67
+1
+100
+AcDbViewport
+ 10
+150
+ 20
+170
+ 30
+0
+ 40
+270
+ 41
+190
+ 68
+1
+ 69
+2
+ 12
+10000
+ 22
+7500
+ 45
+19000.0
+ 51
+0
+  0
+INSERT
+  5
+248
+  8
+TB-INSERT
+ 67
+1
+ 66
+1
+  2
+TB_A3
+ 10
+230.0
+ 20
+10
+ 30
+0
+ 41
+1
+ 42
+1
+ 43
+1
+ 50
+0
+  0
+ATTRIB
+  5
+249
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+58
+ 30
+0
+ 40
+4
+  1
+CAIRO TOWER
+  2
+PROJECT
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+24A
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+38
+ 30
+0
+ 40
+5
+  1
+COLUMN SCHEDULE & DETAILS
+  2
+TITLE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+24B
+  8
+TB-ATTR
+ 67
+1
+ 10
+353.0
+ 20
+16
+ 30
+0
+ 40
+4.5
+  1
+CT-STR-DWG-0203
+  2
+DWG_NO
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+24C
+  8
+TB-ATTR
+ 67
+1
+ 10
+386.0
+ 20
+40
+ 30
+0
+ 40
+5
+  1
+C
+  2
+REV
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+24D
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+1:25
+  2
+SCALE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+24E
+  8
+TB-ATTR
+ 67
+1
+ 10
+273.0
+ 20
+16
+ 30
+0
+ 40
+3.5
+  1
+03/04/2026
+  2
+DATE
+ 70
+0
+ 50
+0
+  0
+SEQEND
+  5
+24F
+  8
+TB-INSERT
+  0
+ENDBLK
+  5
+26B
+  8
+0
+  0
+BLOCK
+  5
+26C
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+*Paper_Space2
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Paper_Space2
+  0
+ENDBLK
+  5
+26D
+  8
+0
+  0
+BLOCK
+  5
+26E
+  8
+0
+100
+AcDbEntity
+100
+AcDbBlockBegin
+  2
+TB_A3
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TB_A3
+  0
+LWPOLYLINE
+  5
+201
+  8
+TB-LINE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+180.0
+ 20
+0
+ 10
+180.0
+ 20
+60.0
+ 10
+0
+ 20
+60.0
+  0
+LINE
+  5
+202
+  8
+TB-LINE
+ 10
+0
+ 20
+20
+ 30
+0
+ 11
+180.0
+ 21
+20
+ 31
+0
+  0
+LINE
+  5
+203
+  8
+TB-LINE
+ 10
+120
+ 20
+0
+ 30
+0
+ 11
+120
+ 21
+60.0
+ 31
+0
+  0
+LINE
+  5
+204
+  8
+TB-LINE
+ 10
+150
+ 20
+20
+ 30
+0
+ 11
+150
+ 21
+45
+ 31
+0
+  0
+LINE
+  5
+205
+  8
+TB-LINE
+ 10
+0
+ 20
+45
+ 30
+0
+ 11
+180.0
+ 21
+45
+ 31
+0
+  0
+LINE
+  5
+206
+  8
+TB-LINE
+ 10
+40
+ 20
+0
+ 30
+0
+ 11
+40
+ 21
+20
+ 31
+0
+  0
+LINE
+  5
+207
+  8
+TB-LINE
+ 10
+80
+ 20
+0
+ 30
+0
+ 11
+80
+ 21
+20
+ 31
+0
+  0
+TEXT
+  5
+208
+  8
+TB-LABEL
+ 10
+2
+ 20
+52
+ 30
+0
+ 40
+2.0
+  1
+PROJECT
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+209
+  8
+TB-LABEL
+ 10
+2
+ 20
+41
+ 30
+0
+ 40
+2.0
+  1
+TITLE
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20A
+  8
+TB-LABEL
+ 10
+122
+ 20
+16
+ 30
+0
+ 40
+2.0
+  1
+DWG NO.
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20B
+  8
+TB-LABEL
+ 10
+152
+ 20
+41
+ 30
+0
+ 40
+2.0
+  1
+REV
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20C
+  8
+TB-LABEL
+ 10
+2
+ 20
+16
+ 30
+0
+ 40
+2.0
+  1
+SCALE
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20D
+  8
+TB-LABEL
+ 10
+42
+ 20
+16
+ 30
+0
+ 40
+2.0
+  1
+DATE
+ 50
+0
+  7
+STANDARD
+  0
+TEXT
+  5
+20E
+  8
+TB-LABEL
+ 10
+82
+ 20
+16
+ 30
+0
+ 40
+2.0
+  1
+DRAWN
+ 50
+0
+  7
+STANDARD
+  0
+ATTDEF
+  5
+20F
+  8
+TB-ATTR
+ 10
+3
+ 20
+48
+ 30
+0
+ 40
+4
+  1
+PROJECT NAME
+  3
+PROJECT
+  2
+PROJECT
+ 70
+0
+  0
+ATTDEF
+  5
+210
+  8
+TB-ATTR
+ 10
+3
+ 20
+28
+ 30
+0
+ 40
+5
+  1
+DRAWING TITLE
+  3
+TITLE
+  2
+TITLE
+ 70
+0
+  0
+ATTDEF
+  5
+211
+  8
+TB-ATTR
+ 10
+123
+ 20
+6
+ 30
+0
+ 40
+4.5
+  1
+DWG-000
+  3
+DWG_NO
+  2
+DWG_NO
+ 70
+0
+  0
+ATTDEF
+  5
+212
+  8
+TB-ATTR
+ 10
+156
+ 20
+30
+ 30
+0
+ 40
+5
+  1
+A
+  3
+REV
+  2
+REV
+ 70
+0
+  0
+ATTDEF
+  5
+213
+  8
+TB-ATTR
+ 10
+3
+ 20
+6
+ 30
+0
+ 40
+4
+  1
+1:100
+  3
+SCALE
+  2
+SCALE
+ 70
+0
+  0
+ATTDEF
+  5
+214
+  8
+TB-ATTR
+ 10
+43
+ 20
+6
+ 30
+0
+ 40
+3.5
+  1
+01/01/2026
+  3
+DATE
+  2
+DATE
+ 70
+0
+  0
+ENDBLK
+  5
+26F
+  8
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LINE
+  5
+217
+  8
+A-WALL
+ 10
+0
+ 20
+0
+ 30
+0
+ 11
+20000
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+218
+  8
+A-WALL
+ 10
+0
+ 20
+3000
+ 30
+0
+ 11
+20000
+ 21
+3000
+ 31
+0
+  0
+LINE
+  5
+219
+  8
+A-WALL
+ 10
+0
+ 20
+6000
+ 30
+0
+ 11
+20000
+ 21
+6000
+ 31
+0
+  0
+LINE
+  5
+21A
+  8
+A-WALL
+ 10
+0
+ 20
+9000
+ 30
+0
+ 11
+20000
+ 21
+9000
+ 31
+0
+  0
+LINE
+  5
+21B
+  8
+A-WALL
+ 10
+0
+ 20
+12000
+ 30
+0
+ 11
+20000
+ 21
+12000
+ 31
+0
+  0
+LINE
+  5
+21C
+  8
+A-WALL
+ 10
+0
+ 20
+15000
+ 30
+0
+ 11
+20000
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+21D
+  8
+A-WALL
+ 10
+0
+ 20
+0
+ 30
+0
+ 11
+0
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+21E
+  8
+A-WALL
+ 10
+2500
+ 20
+0
+ 30
+0
+ 11
+2500
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+21F
+  8
+A-WALL
+ 10
+5000
+ 20
+0
+ 30
+0
+ 11
+5000
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+220
+  8
+A-WALL
+ 10
+7500
+ 20
+0
+ 30
+0
+ 11
+7500
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+221
+  8
+A-WALL
+ 10
+10000
+ 20
+0
+ 30
+0
+ 11
+10000
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+222
+  8
+A-WALL
+ 10
+12500
+ 20
+0
+ 30
+0
+ 11
+12500
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+223
+  8
+A-WALL
+ 10
+15000
+ 20
+0
+ 30
+0
+ 11
+15000
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+224
+  8
+A-WALL
+ 10
+17500
+ 20
+0
+ 30
+0
+ 11
+17500
+ 21
+15000
+ 31
+0
+  0
+LINE
+  5
+225
+  8
+A-WALL
+ 10
+20000
+ 20
+0
+ 30
+0
+ 11
+20000
+ 21
+15000
+ 31
+0
+  0
+LWPOLYLINE
+  5
+226
+  8
+A-GRID
+100
+AcDbPolyline
+ 90
+5
+ 70
+0
+ 10
+1000
+ 20
+1000
+ 10
+9000
+ 20
+1000
+ 42
+0.5
+ 10
+9000
+ 20
+6000
+ 10
+5000
+ 20
+6000
+ 42
+-0.4
+ 10
+5000
+ 20
+9000
+  0
+CIRCLE
+  5
+227
+  8
+A-COL
+ 10
+12000
+ 20
+7000
+ 30
+0
+ 40
+1500
+  0
+ARC
+  5
+228
+  8
+A-DOOR
+ 10
+3000
+ 20
+3000
+ 30
+0
+ 40
+900
+ 50
+0
+ 51
+90
+  0
+TEXT
+  5
+229
+  8
+A-ANNO
+ 10
+2000
+ 20
+12000
+ 30
+0
+ 40
+250
+  1
+LEVEL 1 FLOOR PLAN
+ 50
+0
+  7
+STANDARD
+  0
+MTEXT
+  5
+22A
+  8
+A-ANNO
+100
+AcDbMText
+ 10
+14000
+ 20
+12000
+ 30
+0
+ 40
+200
+ 41
+100
+ 71
+1
+  1
+NOTE 1\PALL DIMENSIONS IN MM
+  0
+LWPOLYLINE
+  5
+22B
+  8
+BORDER
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+420.0
+ 20
+0
+ 10
+420.0
+ 20
+297.0
+ 10
+0
+ 20
+297.0
+  0
+LWPOLYLINE
+  5
+22C
+  8
+BORDER
+ 67
+1
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+10
+ 20
+10
+ 10
+410.0
+ 20
+10
+ 10
+410.0
+ 20
+287.0
+ 10
+10
+ 20
+287.0
+  0
+VIEWPORT
+  5
+22D
+  8
+VPORTS
+ 67
+1
+100
+AcDbViewport
+ 10
+150
+ 20
+170
+ 30
+0
+ 40
+270
+ 41
+190
+ 68
+1
+ 69
+2
+ 12
+10000
+ 22
+7500
+ 45
+19000.0
+ 51
+0
+  0
+INSERT
+  5
+22E
+  8
+TB-INSERT
+ 67
+1
+ 66
+1
+  2
+TB_A3
+ 10
+230.0
+ 20
+10
+ 30
+0
+ 41
+1
+ 42
+1
+ 43
+1
+ 50
+0
+  0
+ATTRIB
+  5
+22F
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+58
+ 30
+0
+ 40
+4
+  1
+CAIRO TOWER
+  2
+PROJECT
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+230
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+38
+ 30
+0
+ 40
+5
+  1
+FOUNDATION PLAN
+  2
+TITLE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+231
+  8
+TB-ATTR
+ 67
+1
+ 10
+353.0
+ 20
+16
+ 30
+0
+ 40
+4.5
+  1
+CT-STR-DWG-0201
+  2
+DWG_NO
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+232
+  8
+TB-ATTR
+ 67
+1
+ 10
+386.0
+ 20
+40
+ 30
+0
+ 40
+5
+  1
+0
+  2
+REV
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+233
+  8
+TB-ATTR
+ 67
+1
+ 10
+233.0
+ 20
+16
+ 30
+0
+ 40
+4
+  1
+1:100
+  2
+SCALE
+ 70
+0
+ 50
+0
+  0
+ATTRIB
+  5
+234
+  8
+TB-ATTR
+ 67
+1
+ 10
+273.0
+ 20
+16
+ 30
+0
+ 40
+3.5
+  1
+01/04/2026
+  2
+DATE
+ 70
+0
+ 50
+0
+  0
+SEQEND
+  5
+235
+  8
+TB-INSERT
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+270
+100
+AcDbDictionary
+  3
+STR-01
+350
+237
+  3
+STR-02
+350
+244
+  3
+STR-03
+350
+251
+  3
+Spare (empty)
+350
+253
+  0
+LAYOUT
+  5
+271
+100
+AcDbPlotSettings
+  1
+
+ 44
+0
+ 45
+0
+ 72
+1
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+330
+254
+  0
+LAYOUT
+  5
+272
+100
+AcDbPlotSettings
+  1
+
+ 44
+420.0
+ 45
+297.0
+ 72
+1
+100
+AcDbLayout
+  1
+STR-01
+ 70
+1
+ 71
+1
+330
+236
+  0
+LAYOUT
+  5
+273
+100
+AcDbPlotSettings
+  1
+
+ 44
+420.0
+ 45
+297.0
+ 72
+1
+100
+AcDbLayout
+  1
+STR-02
+ 70
+1
+ 71
+2
+330
+243
+  0
+LAYOUT
+  5
+274
+100
+AcDbPlotSettings
+  1
+
+ 44
+420.0
+ 45
+297.0
+ 72
+1
+100
+AcDbLayout
+  1
+STR-03
+ 70
+1
+ 71
+3
+330
+250
+  0
+LAYOUT
+  5
+275
+100
+AcDbPlotSettings
+  1
+
+ 44
+420.0
+ 45
+297.0
+ 72
+1
+100
+AcDbLayout
+  1
+Spare (empty)
+ 70
+1
+ 71
+4
+330
+252
+  0
+ENDSEC
+  0
+EOF

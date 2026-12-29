@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "mode": "cad",
+  "fields": [
+    {
+      "key": "drawing_number",
+      "label": "Drawing Number",
+      "required": true,
+      "mode": "assemble",
+      "join": "-",
+      "parts": [
+        {
+          "method": "region",
+          "layer": "TB-PRJ",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "grid",
+            "cols": 42,
+            "rows": 30,
+            "cells": [
+              [
+                24,
+                28
+              ]
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        },
+        {
+          "method": "region",
+          "layer": "TB-DISC",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "grid",
+            "cols": 42,
+            "rows": 30,
+            "cells": [
+              [
+                26,
+                28
+              ]
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        },
+        {
+          "method": "region",
+          "layer": "TB-TYPE",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "grid",
+            "cols": 42,
+            "rows": 30,
+            "cells": [
+              [
+                29,
+                28
+              ]
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        },
+        {
+          "method": "region",
+          "layer": "TB-SEQ",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "grid",
+            "cols": 42,
+            "rows": 30,
+            "cells": [
+              [
+                32,
+                28
+              ],
+              [
+                33,
+                28
+              ]
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        }
+      ]
+    },
+    {
+      "key": "title",
+      "label": "Drawing Title",
+      "required": true,
+      "mode": "first",
+      "join": "-",
+      "parts": [
+        {
+          "method": "layer_text",
+          "layer": "TB-TITLE",
+          "block": "",
+          "tag": "",
+          "region": null,
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        }
+      ]
+    },
+    {
+      "key": "revision",
+      "label": "Revision",
+      "required": false,
+      "mode": "first",
+      "join": "-",
+      "parts": [
+        {
+          "method": "layer_text",
+          "layer": "TB-REV",
+          "block": "",
+          "tag": "",
+          "region": null,
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        }
+      ]
+    },
+    {
+      "key": "scale",
+      "label": "Scale",
+      "required": false,
+      "mode": "first",
+      "join": "-",
+      "parts": []
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "required": false,
+      "mode": "first",
+      "join": "-",
+      "parts": []
+    }
+  ],
+  "options": {
+    "auto_scale": true,
+    "auto_size": true,
+    "skip_empty": true,
+    "cad": {
+      "sheet_source": "paper",
+      "exclude_layouts": "",
+      "frame_layer": "",
+      "split_block": "",
+      "viewports": true
+    },
+    "pdf": {
+      "pages": "all"
+    }
+  },
+  "name": "CAD_ISO_number_from_4_grid_cells"
+}

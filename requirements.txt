@@ -1,0 +1,5 @@
+# All free / open-source.
+flask>=3.0            # BSD-3     local web UI server
+openpyxl>=3.1         # MIT       Excel (.xlsx) register
+pdfminer.six>=20231228 # MIT      PDF text + layer (optional-content) extraction
+pypdfium2>=4.30       # Apache-2 / BSD   PDF page rendering (PDFium)

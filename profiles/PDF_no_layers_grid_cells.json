@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "mode": "pdf",
+  "fields": [
+    {
+      "key": "drawing_number",
+      "label": "Drawing Number",
+      "required": true,
+      "mode": "assemble",
+      "join": "-",
+      "parts": [
+        {
+          "method": "region",
+          "layer": "",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "grid",
+            "cols": 48,
+            "rows": 40,
+            "cells": [
+              [
+                39,
+                37
+              ]
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        },
+        {
+          "method": "region",
+          "layer": "",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "grid",
+            "cols": 48,
+            "rows": 40,
+            "cells": [
+              [
+                41,
+                37
+              ]
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        },
+        {
+          "method": "region",
+          "layer": "",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "grid",
+            "cols": 48,
+            "rows": 40,
+            "cells": [
+              [
+                43,
+                37
+              ]
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        },
+        {
+          "method": "region",
+          "layer": "",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "grid",
+            "cols": 48,
+            "rows": 40,
+            "cells": [
+              [
+                46,
+                37
+              ]
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        }
+      ]
+    },
+    {
+      "key": "title",
+      "label": "Drawing Title",
+      "required": true,
+      "mode": "first",
+      "join": "-",
+      "parts": [
+        {
+          "method": "region",
+          "layer": "",
+          "block": "",
+          "tag": "",
+          "region": {
+            "mode": "abs",
+            "anchor": "br",
+            "x": [
+              300,
+              560
+            ],
+            "y": [
+              108,
+              135
+            ]
+          },
+          "rmatch": "center",
+          "regex": "",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        }
+      ]
+    },
+    {
+      "key": "revision",
+      "label": "Revision",
+      "required": false,
+      "mode": "first",
+      "join": "-",
+      "parts": []
+    },
+    {
+      "key": "scale",
+      "label": "Scale",
+      "required": false,
+      "mode": "first",
+      "join": "-",
+      "parts": [
+        {
+          "method": "pattern",
+          "layer": "",
+          "block": "",
+          "tag": "",
+          "region": null,
+          "rmatch": "center",
+          "regex": "(1\\s*:\\s*\\d+)",
+          "pick": "all",
+          "index": 1,
+          "sep": " ",
+          "prefix": "",
+          "suffix": "",
+          "case": ""
+        }
+      ]
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "required": false,
+      "mode": "first",
+      "join": "-",
+      "parts": []
+    }
+  ],
+  "options": {
+    "auto_scale": true,
+    "auto_size": true,
+    "skip_empty": true,
+    "cad": {
+      "sheet_source": "paper",
+      "exclude_layouts": "",
+      "frame_layer": "",
+      "split_block": "",
+      "viewports": true
+    },
+    "pdf": {
+      "pages": "all"
+    }
+  },
+  "name": "PDF_no_layers_grid_cells"
+}
